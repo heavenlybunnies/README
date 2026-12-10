@@ -34,7 +34,7 @@ ${\textsf{\color{#88d1af} nsh Anaxa yume! will just block doubles! I have other 
 <img align="right" width="200" height="200" src="https://github.com/heavenlybunnies/heavenlybunnies/blob/6c68cc3cdfe122d9ceb443366714a529031426d5/image%20(8).webp">
 
 ${\textsf{\color{#} Ponytown info!}}$
-${\textsf{\color{#f0afd4} c*h*k are always welcome!! i don't bite}}$
+${\textsf{\color{#f0afd4} c+h+k are always welcome!! i don't bite}}$
 ${\textsf{\color{#f0afd4} minors iwec}}$
 ${\textsf{\color{#} pls don't rp with me in anyway}}$
 ${\textsf{\color{#} usually sitting with friends in a cuddpile}}$

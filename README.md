@@ -38,8 +38,7 @@ ${\textsf{\color{#f0afd4} c*h*k are always welcome!! i don't bite}}$
 ${\textsf{\color{#f0afd4} minors iwec}}$
 ${\textsf{\color{#} pls don't rp with me in anyway}}$
 ${\textsf{\color{#} usually sitting with friends in a cuddpile}}$
-${\textsf{\color{#} mostly offtab / afk alot, so w2i if you need smth}}$
-${\textsf{\color{#} just don't be a horrible person okay? and we'll be fine}}$
+${\textsf{\color{#} Often afk! whisper to int! Just dont be a horrible person <3 }}$
 
 ${\textsf{\color{#88d1af} My lovely friends!!}}$
 ${\textsf{\color{#88d1af} Void, rumi, vee, Gabe, Haru, Crystal/Isaac, Xyl, Ryu, and Ren!}}$
